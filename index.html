@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Pulp DAW · NoDAW Labs</title>
+    <meta name="description" content="Pulp DAW by NoDAW Labs — pro audio tools without the DAW tax. Local-first, one-time, luxury studio UI." />
+    <meta name="theme-color" content="#07080c" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+    <div class="grid-bg" aria-hidden="true"></div>
+    <header class="nav">
+      <a class="brand" href="#top">
+        <span class="mark"></span>
+        <span><strong>PULP DAW</strong><small>by NoDAW Labs</small></span>
+      </a>
+      <nav class="nav-links">
+        <a href="#modules">Modules</a>
+        <a href="#why">Why</a>
+        <a href="#pricing">Get it</a>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="theme-btn" id="themeToggle" aria-label="Toggle theme">🌙</button>
+        <a class="btn primary" href="https://nodaw.gumroad.com/" target="_blank" rel="noreferrer">Shop</a>
+      </div>
+    </header>
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Public luxury · local first · one-time</p>
+          <h1>Pro audio<br /><span class="glow-text">without the DAW tax</span></h1>
+          <p class="lede">Pulp DAW is the public face of NoDAW Labs — trim, convert, A/B, stems, pitch, and FX chains in a cyber-HUD studio shell. Built for producers who want results, not subscriptions.</p>
+          <div class="hero-cta">
+            <a class="btn primary large" href="https://nodaw.gumroad.com/" target="_blank" rel="noreferrer">Enter the suite</a>
+            <a class="btn ghost large" href="#modules">Inspect modules</a>
+          </div>
+          <p class="micro">Built with care in Louisville, KY</p>
+        </div>
+        <div class="rack" id="rack" aria-label="Pulp DAW module rack preview">
+          <div class="rack-chrome">
+            <span class="led on"></span>
+            <span class="rack-title">PULP · RACK 01</span>
+            <span class="rack-meta">48k · 24-bit · LOCAL</span>
+          </div>
+          <div class="modules-row">
+            <article class="mod" data-mod="trim"><header>TRIM</header><div class="wave"></div><div class="knobs"><span class="knob" style="--rot: 40deg"></span><span class="knob" style="--rot: 120deg"></span></div><footer>IN → OUT</footer></article>
+            <article class="mod accent" data-mod="split"><header>SPLIT</header><div class="spectrum"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="knobs"><span class="knob" style="--rot: 200deg"></span><span class="knob" style="--rot: 80deg"></span></div><footer>STEMS · AI</footer></article>
+            <article class="mod" data-mod="screw"><header>SCREW</header><div class="dial-read">−3.2 st</div><div class="knobs"><span class="knob large" style="--rot: 300deg"></span></div><footer>PITCH · TIME</footer></article>
+            <article class="mod" data-mod="fx"><header>FX</header><div class="chain"><span>EQ</span><span>COMP</span><span>SAT</span></div><div class="knobs"><span class="knob" style="--rot: 160deg"></span><span class="knob" style="--rot: 20deg"></span></div><footer>CHAIN</footer></article>
+          </div>
+          <div class="meter-bar"><div class="meter"><span style="width: 62%"></span></div><div class="meter"><span style="width: 48%"></span></div></div>
+        </div>
+      </section>
+      <section id="modules" class="section">
+        <div class="section-head"><h2>Module faces</h2><p>Plugin-grade controls. Stage-readable. Same language as the rest of NoDAW Labs.</p></div>
+        <div class="card-grid">
+          <article class="card"><h3>TrimIt</h3><p>Precision waveform trim with click-drag selection. Free tier ready.</p><span class="tag">FREE</span></article>
+          <article class="card"><h3>ConvertIt</h3><p>MP3, WAV, FLAC, OGG — batch friendly, no cloud upload required.</p><span class="tag">FREE</span></article>
+          <article class="card"><h3>TestIt</h3><p>Instant A/B switching. Trust your ears, not the marketing meter.</p><span class="tag">FREE</span></article>
+          <article class="card"><h3>SplitIt</h3><p>Stem separation for vocals, drums, bass, and more. Local when it matters.</p><span class="tag pro">PRO</span></article>
+          <article class="card"><h3>ScrewIt</h3><p>Pitch and tempo with producer-grade precision. Chop culture native.</p><span class="tag pro">PRO</span></article>
+          <article class="card"><h3>FXit</h3><p>One-click chains that sound expensive — without renting a DAW seat.</p><span class="tag pro">PRO</span></article>
+        </div>
+      </section>
+      <section id="why" class="section why">
+        <div class="section-head"><h2>Why Pulp</h2></div>
+        <ul class="why-list">
+          <li><strong>No subscription theater</strong><span>One-time purchases. Own the tools.</span></li>
+          <li><strong>Local-first DNA</strong><span>Your stems stay on your machine whenever the product allows it.</span></li>
+          <li><strong>Luxury UI, serious DSP</strong><span>Cyber-HUD aesthetics with controls built for dark studios.</span></li>
+          <li><strong>NoDAW Labs ecosystem</strong><span>Liminal, CoProducer, Screw, reTUNE — same family, sharper focus.</span></li>
+        </ul>
+      </section>
+      <section id="pricing" class="section cta-band">
+        <h2>Get into the suite</h2>
+        <p>Shop live NoDAW Labs products. Pulp DAW is the public front door.</p>
+        <div class="hero-cta">
+          <a class="btn primary large" href="https://nodaw.gumroad.com/" target="_blank" rel="noreferrer">Open NoDAW shop</a>
+          <a class="btn ghost large" href="https://github.com/myaiplug/nodaw-labs-hub" target="_blank" rel="noreferrer">Labs hub</a>
+        </div>
+      </section>
+    </main>
+    <footer class="foot">
+      <div><strong>Pulp DAW</strong> · NoDAW Labs <span class="sep">·</span> Built with care in Louisville, KY</div>
+      <div class="foot-links">
+        <a href="https://github.com/myaiplug" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://x.com/My_Ai_Plug" target="_blank" rel="noreferrer">X</a>
+      </div>
+    </footer>
+    <script src="main.js"></script>
+  </body>
+</html>
